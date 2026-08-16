@@ -9,36 +9,36 @@ The project includes data preprocessing, exploratory data analysis (EDA), featur
 # 📂 Dataset
 
 The dataset contains information about residential properties, including:
-MSSubClass
-MSZoning
-LotArea
-LotConfig
-BldgType
-OverallCond
-YearBuilt
-YearRemodAdd
-Exterior1st
-BsmtFinSF2
-TotalBsmtSF
+MSSubClass,
+MSZoning,
+LotArea,
+LotConfig,
+BldgType,
+OverallCond,
+YearBuilt,
+YearRemodAdd,
+Exterior1st,
+BsmtFinSF2,
+TotalBsmtSF,
 SalePrice (Target Variable)
 
 #🎯 Objective
 
-Clean and preprocess the dataset
-Handle missing values
-Encode categorical variables
-Train a Linear Regression model
-Predict house prices
+Clean and preprocess the dataset,
+Handle missing values,
+Encode categorical variables,
+Train a Linear Regression model,
+Predict house prices,
 Evaluate model performance
 
 # 🛠 Technologies Used
 
-Python
-Jupyter Notebook
-Pandas
-NumPy
-Matplotlib
-Seaborn
+Python,
+Jupyter Notebook,
+Pandas,
+NumPy,
+Matplotlib,
+Seaborn,
 Scikit-learn
 
 # 📊 Machine Learning Workflow
@@ -55,9 +55,9 @@ Scikit-learn
 # 📈 Model Evaluation Metrics
 
 # The model is evaluated using:
-Mean Absolute Error (MAE)
-Mean Squared Error (MSE)
-Root Mean Squared Error (RMSE)
+Mean Absolute Error (MAE),
+Mean Squared Error (MSE),
+Root Mean Squared Error (RMSE),
 R² Score
 
 # 📷 Results
